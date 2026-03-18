@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  base: '/CREATIVE-AI/',
+  base: '/Creative-ai/',
   plugins: [
     react(),
     tailwindcss(),
